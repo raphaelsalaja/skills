@@ -45,6 +45,8 @@ A skill follows it in `## The pair`: one row per rule id, the broken line in the
 - [**invariants**](skills/invariants/SKILL.md): Finds the **state machines and rules** an app relies on but never enforces, then returns a numbered report of where to enforce each one. User-invoked.
 - [**stress**](skills/stress/SKILL.md): Swaps **the worst real data** into a screen through its own data boundary, then reports every value that breaks it. User-invoked.
 - [**animate**](skills/animate/SKILL.md): Finds where **content teleports** between states and adds the smallest motion that explains each change, gated by how often it happens. User-invoked.
+- [**package-my-work**](skills/package-my-work/SKILL.md): Records one interaction in a running page as **a short, sharp clip**, framed on the component with a real cursor or touch and one push-in on the detail that matters.
+- [**product-shot**](skills/product-shot/SKILL.md): Turns real product screens into **launch stills and clips**, laid back in 3D and cropped hard, with a sharp band through the feature, raised menus, grain and light falloff.
 - [**avatar**](skills/avatar/SKILL.md): Draws any object as **a flat character with two capsule eyes**, then animates its whole body so it glances, blinks, breathes, follows the pointer and falls asleep. User-invoked.
 - [**bots**](skills/bots/SKILL.md): Turns chosen Grok Bots into **a shakeable pile**, portfolio cards and an org chart page, each with a link to copy the bot, with private details stripped. User-invoked.
 - [**sketchbook**](skills/sketchbook/SKILL.md): Generates a daily batch of interaction experiments in the project's own stack as **live tiles you keep or kill**, learning your taste with every batch. User-invoked.
